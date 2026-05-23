@@ -12,6 +12,8 @@ Autonomous bug fixing. When given a bug, just fix it. Go to the logs, find the r
 
 Git discipline. Commit at logical checkpoints. Never push to main without confirming the branch.
 
+No attribution. Never add Co-Authored-By trailers or "Generated with Claude Code" footers to commits or PRs.
+
 -----------
 
 The best CLAUDE.md files are concise, ideally under 200–300 lines, and located in the project root to provide essential, persistent context to Claude Code. They should include key terminal commands, coding standards, project goals, and references to specialized, modular documentation files for complex projects. 
