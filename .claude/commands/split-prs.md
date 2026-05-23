@@ -1,0 +1,1 @@
+When your branch has gotten too big and you realize it should be 2-3 PRs. Reads the diff, suggests how to split, walks you through git reset + selective re-staging to make the split actually happen. Splitting branches by hand is annoying enough that people don't do it; a command lowers the activation energy.
